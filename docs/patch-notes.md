@@ -36,3 +36,4 @@
 - patch 35 — gjallarhorn inferno — json lens
 - patch 36 — gjallarhorn inferno — json lens
 - patch 37 — gjallarhorn inferno — json lens
+- patch 38 — gjallarhorn inferno — json lens
