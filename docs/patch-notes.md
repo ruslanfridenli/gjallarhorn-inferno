@@ -40,3 +40,4 @@
 - patch 39 — gjallarhorn inferno — json lens
 - patch 40 — gjallarhorn inferno — json lens
 - patch 41 — gjallarhorn inferno — json lens
+- patch 42 — gjallarhorn inferno — json lens
