@@ -26,3 +26,4 @@
 - patch 25 — gjallarhorn inferno — json lens
 - patch 26 — gjallarhorn inferno — json lens
 - patch 27 — gjallarhorn inferno — json lens
+- patch 28 — gjallarhorn inferno — json lens
