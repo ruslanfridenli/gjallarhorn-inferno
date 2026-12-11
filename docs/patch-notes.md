@@ -73,3 +73,4 @@
 - patch 17 — gjallarhorn inferno — json lens
 - patch 18 — gjallarhorn inferno — json lens
 - patch 19 — gjallarhorn inferno — json lens
+- patch 20 — gjallarhorn inferno — json lens
